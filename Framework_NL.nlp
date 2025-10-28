@@ -1,0 +1,16 @@
+# Project description file
+
+project.name=Framework_NL
+project.version=8.10
+project.original.version=8.10
+product.name=NeoLoad
+product.original.name=NeoLoad
+ssh.trustUnknownHosts.MONITORS=false
+monitor.tls.insecure=false
+product.original.version=2025.1.2
+project.is-open-test-settings-after-upload=false
+project.id=bd0a5586-9457-4b9a-b837-6634617c1a12
+project.config.path=config.zip
+project.config.storage=ZIP
+team.server.enabled=true
+team.server.project=/Padmakar0412/NS_NeoLoad_Upgrade

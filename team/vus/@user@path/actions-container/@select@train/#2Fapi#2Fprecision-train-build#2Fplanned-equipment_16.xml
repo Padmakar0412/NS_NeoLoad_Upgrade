@@ -1,0 +1,61 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false"
+    name="/api/precision-train-build/planned-equipment_16"
+    playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/a8a3a330-08ef-440c-bf9f-fdeec5d99e22.zip"
+    slaProfileEnabled="false" thinkTime="0"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="a8a3a330-08ef-440c-bf9f-fdeec5d99e22">
+    <embedded-action>044185eb-f255-4823-a18c-930de6c0fd42</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_a8a3a330-08ef-440c-bf9f-fdeec5d99e22.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="application/json;charset=UTF-8"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="POST" name="/api/precision-train-build/planned-equipment"
+    path="/api/precision-train-build/planned-equipment"
+    postCharset="ISO-8859-1" postType="4"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/a8a3a330-08ef-440c-bf9f-fdeec5d99e22.zip"
+    recordedResponseCode="200" responseSize="2"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="044185eb-f255-4823-a18c-930de6c0fd42" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_044185eb-f255-4823-a18c-930de6c0fd42</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_044185eb-f255-4823-a18c-930de6c0fd42.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/precision-train-build/prebuild"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="9796a227f29e4cbd38e610c794426b8b=55b84a249c9c9eda1013d1284408f690; jwt=eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJYN004UCIsInBlcm1pc3Npb25zIjpbIklUUEFETUlOIiwiVFlFU19VU0VSIiwiVFJBSU5fUkVQT1JUSU5HX1dSSVRFIiwiVFJBSU5fUkVQT1JUSU5HIiwiTUFSU0hBTExJTkdfV1JJVEUiLCJTVEFUSU9OX1RSQUNLX1dSSVRFIiwiRklFTERfT1BTX1dSSVRFIl0sIndvcmtTdGF0ZSI6IiIsInJhY2YiOiJYN004UCIsIndvcmtDaXR5IjoiIiwibmFtZSI6IlVzZXIgWDdNOFAiLCJwb3NpdGlvbiI6IiIsImRlcGFydG1lbnQiOiIiLCJqb2IiOiIiLCJleHAiOjE3NjE2NDY1ODIsImlhdCI6MTc2MTU5MjU4Mn0.FSiJ6bPwk4EU604wIHf61xX5OwFOe-BfsK4pVRZhZdyPXg_EEW2rGzAuwkqy3Cu7BFYuylpKvnSuE3UYfYtpXNPRQsTtAQBdoZEV43y_xeCO53VGAEi41xeQ19nw7oR0ZG0CSaQPsSXWvwLVX3xTe13quMuMzNSd53qHrrYpRQH8RnyLAjaHh64R8thh8wHCq6vNYkfxJhEPQ0lpjt8S5Z2N76GR8CfeG3WX6iV4wHNEGytfDdfJJfIOiTgNOnyrj0EB9afOa9k6_PlAaQ78eYrcy2PYyQM5B2kLkwKxOS7LjIGkXDEIvPB6cXTjR-TmHiSjqz5lILE6yY4yQ8TM_g; _dd_s=rum=0&amp;expire=1761593583399&amp;logs=0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1, i"/>
+    <header name="accept" value="application/json, text/plain, */*"/>
+    <header name="authorization" value="Bearer eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJYN004UCIsInBlcm1pc3Npb25zIjpbIklUUEFETUlOIiwiVFlFU19VU0VSIiwiVFJBSU5fUkVQT1JUSU5HX1dSSVRFIiwiVFJBSU5fUkVQT1JUSU5HIiwiTUFSU0hBTExJTkdfV1JJVEUiLCJTVEFUSU9OX1RSQUNLX1dSSVRFIiwiRklFTERfT1BTX1dSSVRFIl0sIndvcmtTdGF0ZSI6IiIsInJhY2YiOiJYN004UCIsIndvcmtDaXR5IjoiIiwibmFtZSI6IlVzZXIgWDdNOFAiLCJwb3NpdGlvbiI6IiIsImRlcGFydG1lbnQiOiIiLCJqb2IiOiIiLCJleHAiOjE3NjE2NDY1ODIsImlhdCI6MTc2MTU5MjU4Mn0.FSiJ6bPwk4EU604wIHf61xX5OwFOe-BfsK4pVRZhZdyPXg_EEW2rGzAuwkqy3Cu7BFYuylpKvnSuE3UYfYtpXNPRQsTtAQBdoZEV43y_xeCO53VGAEi41xeQ19nw7oR0ZG0CSaQPsSXWvwLVX3xTe13quMuMzNSd53qHrrYpRQH8RnyLAjaHh64R8thh8wHCq6vNYkfxJhEPQ0lpjt8S5Z2N76GR8CfeG3WX6iV4wHNEGytfDdfJJfIOiTgNOnyrj0EB9afOa9k6_PlAaQ78eYrcy2PYyQM5B2kLkwKxOS7LjIGkXDEIvPB6cXTjR-TmHiSjqz5lILE6yY4yQ8TM_g"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="content-type" value="application/json"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="empty"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Mon, 27 Oct 2025 19:18:04 GMT&#xd;
+content-type: application/json;charset=UTF-8&#xd;
+content-length: 2&#xd;
+vary: Origin&#xd;
+vary: Access-Control-Request-Method&#xd;
+vary: Access-Control-Request-Headers&#xd;
+cache-control: no-cache, no-store, max-age=0, must-revalidate&#xd;
+pragma: no-cache&#xd;
+expires: 0&#xd;
+x-content-type-options: nosniff&#xd;
+strict-transport-security: max-age=31536000 ; includeSubDomains&#xd;
+x-frame-options: DENY&#xd;
+x-xss-protection: 1 ; mode=block&#xd;
+referrer-policy: no-referrer&#xd;
+x-ua-compatible: IE=11</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+    <textPostContent><![CDATA[{"train":{"trainSymbol":"91X","originDate":"2025-10-26","locSequenceNumber":40,"linkSequenceNumber":1},"plannedDFLCBlocks":[],"stationCode":"242H","equipment":[{"initial":"PROX","number":"0000061097","classCode":"CHATTP"},{"initial":"SHPX","number":"0000206469","classCode":"CHATTP"},{"initial":"BTTX","number":"0000880415","classCode":"CHATEOC"},{"initial":"OEEX","number":"0000255004","classCode":"CHATTP"},{"initial":"STSX","number":"0000004296","classCode":"CHATTP"},{"initial":"STSX","number":"0000052227","classCode":"CHATTP"},{"initial":"STSX","number":"0000003051","classCode":"CHATTP"},{"initial":"STSX","number":"0000052242","classCode":"CHATTP"},{"initial":"STSX","number":"0000004656","classCode":"CHATTP"},{"initial":"STSX","number":"0000004701","classCode":"CHATTP"},{"initial":"TBOX","number":"0000666960","classCode":"DISPO"},{"initial":"TBOX","number":"0000662934","classCode":"CHATEOC"},{"initial":"NKCR","number":"0000008742","classCode":"NSMTYBI"},{"initial":"COER","number":"0000900610","classCode":"CHATEOC"},{"initial":"UCRY","number":"0000503768","classCode":"CHATEOC"},{"initial":"COER","number":"0000900709","classCode":"CHATEOC"},{"initial":"TTGX","number":"0000990700","classCode":"CHATEOC"},{"initial":"TTGX","number":"0000961611","classCode":"NSMTYBI"},{"initial":"TTGX","number":"0000991669","classCode":"NSMTYBI"},{"initial":"TTGX","number":"0000715909","classCode":"NSMTYBI"},{"initial":"TTGX","number":"0000996099","classCode":"NSMTYBI"},{"initial":"TTGX","number":"0000708442","classCode":"NSMTYBI"},{"initial":"TTGX","number":"0000696542","classCode":"NSMTYBI"},{"initial":"TTGX","number":"0000708500","classCode":"NSMTYBI"},{"initial":"WRWK","number":"0000009005","classCode":"NSMTYBI"},{"initial":"WRWK","number":"0000405506","classCode":"NSMTYBI"},{"initial":"TTGX","number":"0000980844","classCode":"NSMTYBI"},{"initial":"TTGX","number":"0000693933","classCode":"NSMTYBI"},{"initial":"TTGX","number":"0000691202","classCode":"NSMTYBI"},{"initial":"TTGX","number":"0000990309","classCode":"NSMTYBI"},{"initial":"BNSF","number":"0000300813","classCode":"NSMTYBI"},{"initial":"TTGX","number":"0000693536","classCode":"NSMTYBI"},{"initial":"TTGX","number":"0000715289","classCode":"NSMTYBI"},{"initial":"TTGX","number":"0000825037","classCode":"NSMTYBI"},{"initial":"CTTX","number":"0000693042","classCode":"NSMTYBI"},{"initial":"NKCR","number":"0000007210","classCode":"GRGTOML"},{"initial":"ETTX","number":"0000703881","classCode":"GRGTOML"},{"initial":"TTGX","number":"0000701840","classCode":"NSMTYBI"},{"initial":"TTGX","number":"0000709708","classCode":"NSMTYBI"},{"initial":"TTGX","number":"0000977193","classCode":"NSMTYBI"},{"initial":"TTGX","number":"0000981098","classCode":"NSMTYBI"},{"initial":"TTGX","number":"0000997327","classCode":"NSMTYBI"}]}]]></textPostContent>
+</http-action>

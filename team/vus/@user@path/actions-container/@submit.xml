@@ -1,0 +1,9 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="Submit" pacingEnd="0" pacingMode="MODE_NO_PACING"
+    pacingStart="0" pacingValue="0" slaProfileEnabled="false"
+    uid="d1702fab-bc27-46bc-80e1-4cffe2d13ec0" weightsEnabled="false">
+    <weighted-embedded-action uid="f39d5237-24db-4de0-9c2f-549dd000d897"/>
+    <weighted-embedded-action uid="222d3af7-c10f-4a4e-99fb-c965d2d4a6b6"/>
+    <weighted-embedded-action uid="1ff5e48c-eb19-46e6-a9f1-1b6129a9df75"/>
+    <weighted-embedded-action uid="c9e05b79-01b7-4833-8451-575198166daa"/>
+</basic-logical-action-container>

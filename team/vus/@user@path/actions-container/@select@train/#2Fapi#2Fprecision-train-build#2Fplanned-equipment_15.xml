@@ -1,0 +1,61 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false"
+    name="/api/precision-train-build/planned-equipment_15"
+    playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/f32fe1b1-905f-4862-b056-ba18a114ab02.zip"
+    slaProfileEnabled="false" thinkTime="0"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="f32fe1b1-905f-4862-b056-ba18a114ab02">
+    <embedded-action>1ac9b787-e742-42f5-8e2c-8605bec78375</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_f32fe1b1-905f-4862-b056-ba18a114ab02.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="application/json;charset=UTF-8"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="POST" name="/api/precision-train-build/planned-equipment"
+    path="/api/precision-train-build/planned-equipment"
+    postCharset="ISO-8859-1" postType="4"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/f32fe1b1-905f-4862-b056-ba18a114ab02.zip"
+    recordedResponseCode="200" responseSize="2"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="1ac9b787-e742-42f5-8e2c-8605bec78375" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_1ac9b787-e742-42f5-8e2c-8605bec78375</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_1ac9b787-e742-42f5-8e2c-8605bec78375.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/precision-train-build/prebuild"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="9796a227f29e4cbd38e610c794426b8b=55b84a249c9c9eda1013d1284408f690; jwt=eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJYN004UCIsInBlcm1pc3Npb25zIjpbIklUUEFETUlOIiwiVFlFU19VU0VSIiwiVFJBSU5fUkVQT1JUSU5HX1dSSVRFIiwiVFJBSU5fUkVQT1JUSU5HIiwiTUFSU0hBTExJTkdfV1JJVEUiLCJTVEFUSU9OX1RSQUNLX1dSSVRFIiwiRklFTERfT1BTX1dSSVRFIl0sIndvcmtTdGF0ZSI6IiIsInJhY2YiOiJYN004UCIsIndvcmtDaXR5IjoiIiwibmFtZSI6IlVzZXIgWDdNOFAiLCJwb3NpdGlvbiI6IiIsImRlcGFydG1lbnQiOiIiLCJqb2IiOiIiLCJleHAiOjE3NjE2NDY1ODIsImlhdCI6MTc2MTU5MjU4Mn0.FSiJ6bPwk4EU604wIHf61xX5OwFOe-BfsK4pVRZhZdyPXg_EEW2rGzAuwkqy3Cu7BFYuylpKvnSuE3UYfYtpXNPRQsTtAQBdoZEV43y_xeCO53VGAEi41xeQ19nw7oR0ZG0CSaQPsSXWvwLVX3xTe13quMuMzNSd53qHrrYpRQH8RnyLAjaHh64R8thh8wHCq6vNYkfxJhEPQ0lpjt8S5Z2N76GR8CfeG3WX6iV4wHNEGytfDdfJJfIOiTgNOnyrj0EB9afOa9k6_PlAaQ78eYrcy2PYyQM5B2kLkwKxOS7LjIGkXDEIvPB6cXTjR-TmHiSjqz5lILE6yY4yQ8TM_g; _dd_s=rum=0&amp;expire=1761593583399&amp;logs=0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1, i"/>
+    <header name="accept" value="application/json, text/plain, */*"/>
+    <header name="authorization" value="Bearer eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJYN004UCIsInBlcm1pc3Npb25zIjpbIklUUEFETUlOIiwiVFlFU19VU0VSIiwiVFJBSU5fUkVQT1JUSU5HX1dSSVRFIiwiVFJBSU5fUkVQT1JUSU5HIiwiTUFSU0hBTExJTkdfV1JJVEUiLCJTVEFUSU9OX1RSQUNLX1dSSVRFIiwiRklFTERfT1BTX1dSSVRFIl0sIndvcmtTdGF0ZSI6IiIsInJhY2YiOiJYN004UCIsIndvcmtDaXR5IjoiIiwibmFtZSI6IlVzZXIgWDdNOFAiLCJwb3NpdGlvbiI6IiIsImRlcGFydG1lbnQiOiIiLCJqb2IiOiIiLCJleHAiOjE3NjE2NDY1ODIsImlhdCI6MTc2MTU5MjU4Mn0.FSiJ6bPwk4EU604wIHf61xX5OwFOe-BfsK4pVRZhZdyPXg_EEW2rGzAuwkqy3Cu7BFYuylpKvnSuE3UYfYtpXNPRQsTtAQBdoZEV43y_xeCO53VGAEi41xeQ19nw7oR0ZG0CSaQPsSXWvwLVX3xTe13quMuMzNSd53qHrrYpRQH8RnyLAjaHh64R8thh8wHCq6vNYkfxJhEPQ0lpjt8S5Z2N76GR8CfeG3WX6iV4wHNEGytfDdfJJfIOiTgNOnyrj0EB9afOa9k6_PlAaQ78eYrcy2PYyQM5B2kLkwKxOS7LjIGkXDEIvPB6cXTjR-TmHiSjqz5lILE6yY4yQ8TM_g"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="content-type" value="application/json"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="empty"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Mon, 27 Oct 2025 19:18:05 GMT&#xd;
+content-type: application/json;charset=UTF-8&#xd;
+content-length: 2&#xd;
+vary: Origin&#xd;
+vary: Access-Control-Request-Method&#xd;
+vary: Access-Control-Request-Headers&#xd;
+cache-control: no-cache, no-store, max-age=0, must-revalidate&#xd;
+pragma: no-cache&#xd;
+expires: 0&#xd;
+x-content-type-options: nosniff&#xd;
+strict-transport-security: max-age=31536000 ; includeSubDomains&#xd;
+x-frame-options: DENY&#xd;
+x-xss-protection: 1 ; mode=block&#xd;
+referrer-policy: no-referrer&#xd;
+x-ua-compatible: IE=11</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+    <textPostContent><![CDATA[{"train":{"trainSymbol":"91X","originDate":"2025-10-26","locSequenceNumber":40,"linkSequenceNumber":1},"plannedDFLCBlocks":[],"stationCode":"242H","equipment":[{"initial":"KCS","number":"0000711105","classCode":"CHATEOC"},{"initial":"TILX","number":"0000315631","classCode":"CHATTP"},{"initial":"TCBX","number":"0000290152","classCode":"CHATTP"},{"initial":"GATX","number":"0000235571","classCode":"CHATTP"},{"initial":"STSX","number":"0000070048","classCode":"CHATTP"},{"initial":"STSX","number":"0000070101","classCode":"CHATTP"},{"initial":"STSX","number":"0000051112","classCode":"CHATTP"},{"initial":"SOU","number":"0000092105","classCode":"CHATTP"},{"initial":"EDFX","number":"0000201505","classCode":"CHATTP"},{"initial":"TILX","number":"0000203195","classCode":"CHATTP"},{"initial":"TILX","number":"0000252187","classCode":"CHATTP"},{"initial":"KFTX","number":"0000253911","classCode":"CHATTP"},{"initial":"TILX","number":"0000252196","classCode":"CHATTP"},{"initial":"TCIX","number":"0000175031","classCode":"CHATTP"},{"initial":"KLRX","number":"0000002816","classCode":"CHATTP"},{"initial":"SHPX","number":"0000042868","classCode":"CHATTP"},{"initial":"TILX","number":"0000540317","classCode":"CHATTP"},{"initial":"AITX","number":"0000037568","classCode":"CHATTP"},{"initial":"CBFX","number":"0000323514","classCode":"CHATTP"},{"initial":"CEFX","number":"0000319703","classCode":"CHATTP"},{"initial":"CEFX","number":"0000319853","classCode":"CHATTP"},{"initial":"TTPX","number":"0000806596","classCode":"CHATEOC"},{"initial":"TCBX","number":"0000290028","classCode":"CHATTP"},{"initial":"TILX","number":"0000192940","classCode":"CHATTP"},{"initial":"TCIX","number":"0000059378","classCode":"CHATTP"},{"initial":"TILX","number":"0000192784","classCode":"CHATTP"},{"initial":"CTCX","number":"0000731733","classCode":"CHATTP"},{"initial":"CTCX","number":"0000731943","classCode":"CHATTP"},{"initial":"CTCX","number":"0000718983","classCode":"CHATTP"},{"initial":"TCBX","number":"0000290078","classCode":"CHATTP"},{"initial":"TCBX","number":"0000290124","classCode":"CHATTP"},{"initial":"TILX","number":"0000318571","classCode":"CHATTP"},{"initial":"TILX","number":"0000194683","classCode":"CHATTP"},{"initial":"CTCX","number":"0000302872","classCode":"CHATTP"},{"initial":"PROX","number":"0000076740","classCode":"CHATTP"},{"initial":"ADMX","number":"0000063717","classCode":"CHATTP"},{"initial":"ITFX","number":"0000212114","classCode":"CHATTP"},{"initial":"CMHX","number":"0000041721","classCode":"CHATTP"},{"initial":"ARMN","number":"0000170565","classCode":"CHATEOC"},{"initial":"ARMN","number":"0000005866","classCode":"CHATEOC"},{"initial":"ADMX","number":"0000028625","classCode":"CHATTP"},{"initial":"UTLX","number":"0000667836","classCode":"CHATTP"},{"initial":"MULX","number":"0000050377","classCode":"CHATTP"},{"initial":"BCOL","number":"0000730195","classCode":"CHATEOC"},{"initial":"BCOL","number":"0000730453","classCode":"CHATEOC"},{"initial":"UTLX","number":"0000674695","classCode":"CHATTP"},{"initial":"GATX","number":"0000226615","classCode":"CHATTP"},{"initial":"SHQX","number":"0000015397","classCode":"CHATTP"},{"initial":"UTLX","number":"0000600816","classCode":"CHATTP"},{"initial":"STSX","number":"0000004057","classCode":"CHATTP"}]}]]></textPostContent>
+</http-action>

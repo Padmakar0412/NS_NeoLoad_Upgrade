@@ -1,0 +1,61 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false"
+    name="/api/precision-train-build/planned-equipment_8"
+    playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/5be046ab-485f-4506-808a-ade51fc59644.zip"
+    slaProfileEnabled="false" thinkTime="0"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="5be046ab-485f-4506-808a-ade51fc59644">
+    <embedded-action>dda27c4d-c56e-4742-911b-25d90281f5d9</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_5be046ab-485f-4506-808a-ade51fc59644.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="application/json;charset=UTF-8"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="POST" name="/api/precision-train-build/planned-equipment"
+    path="/api/precision-train-build/planned-equipment"
+    postCharset="ISO-8859-1" postType="4"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/5be046ab-485f-4506-808a-ade51fc59644.zip"
+    recordedResponseCode="200" responseSize="2"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="dda27c4d-c56e-4742-911b-25d90281f5d9" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_dda27c4d-c56e-4742-911b-25d90281f5d9</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_dda27c4d-c56e-4742-911b-25d90281f5d9.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/precision-train-build/prebuild"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="9796a227f29e4cbd38e610c794426b8b=55b84a249c9c9eda1013d1284408f690; jwt=eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJYN004UCIsInBlcm1pc3Npb25zIjpbIklUUEFETUlOIiwiVFlFU19VU0VSIiwiVFJBSU5fUkVQT1JUSU5HX1dSSVRFIiwiVFJBSU5fUkVQT1JUSU5HIiwiTUFSU0hBTExJTkdfV1JJVEUiLCJTVEFUSU9OX1RSQUNLX1dSSVRFIiwiRklFTERfT1BTX1dSSVRFIl0sIndvcmtTdGF0ZSI6IiIsInJhY2YiOiJYN004UCIsIndvcmtDaXR5IjoiIiwibmFtZSI6IlVzZXIgWDdNOFAiLCJwb3NpdGlvbiI6IiIsImRlcGFydG1lbnQiOiIiLCJqb2IiOiIiLCJleHAiOjE3NjE2NDY1ODIsImlhdCI6MTc2MTU5MjU4Mn0.FSiJ6bPwk4EU604wIHf61xX5OwFOe-BfsK4pVRZhZdyPXg_EEW2rGzAuwkqy3Cu7BFYuylpKvnSuE3UYfYtpXNPRQsTtAQBdoZEV43y_xeCO53VGAEi41xeQ19nw7oR0ZG0CSaQPsSXWvwLVX3xTe13quMuMzNSd53qHrrYpRQH8RnyLAjaHh64R8thh8wHCq6vNYkfxJhEPQ0lpjt8S5Z2N76GR8CfeG3WX6iV4wHNEGytfDdfJJfIOiTgNOnyrj0EB9afOa9k6_PlAaQ78eYrcy2PYyQM5B2kLkwKxOS7LjIGkXDEIvPB6cXTjR-TmHiSjqz5lILE6yY4yQ8TM_g; _dd_s=rum=0&amp;expire=1761593583399&amp;logs=0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1, i"/>
+    <header name="accept" value="application/json, text/plain, */*"/>
+    <header name="authorization" value="Bearer eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJYN004UCIsInBlcm1pc3Npb25zIjpbIklUUEFETUlOIiwiVFlFU19VU0VSIiwiVFJBSU5fUkVQT1JUSU5HX1dSSVRFIiwiVFJBSU5fUkVQT1JUSU5HIiwiTUFSU0hBTExJTkdfV1JJVEUiLCJTVEFUSU9OX1RSQUNLX1dSSVRFIiwiRklFTERfT1BTX1dSSVRFIl0sIndvcmtTdGF0ZSI6IiIsInJhY2YiOiJYN004UCIsIndvcmtDaXR5IjoiIiwibmFtZSI6IlVzZXIgWDdNOFAiLCJwb3NpdGlvbiI6IiIsImRlcGFydG1lbnQiOiIiLCJqb2IiOiIiLCJleHAiOjE3NjE2NDY1ODIsImlhdCI6MTc2MTU5MjU4Mn0.FSiJ6bPwk4EU604wIHf61xX5OwFOe-BfsK4pVRZhZdyPXg_EEW2rGzAuwkqy3Cu7BFYuylpKvnSuE3UYfYtpXNPRQsTtAQBdoZEV43y_xeCO53VGAEi41xeQ19nw7oR0ZG0CSaQPsSXWvwLVX3xTe13quMuMzNSd53qHrrYpRQH8RnyLAjaHh64R8thh8wHCq6vNYkfxJhEPQ0lpjt8S5Z2N76GR8CfeG3WX6iV4wHNEGytfDdfJJfIOiTgNOnyrj0EB9afOa9k6_PlAaQ78eYrcy2PYyQM5B2kLkwKxOS7LjIGkXDEIvPB6cXTjR-TmHiSjqz5lILE6yY4yQ8TM_g"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="content-type" value="application/json"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="empty"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Mon, 27 Oct 2025 19:18:04 GMT&#xd;
+content-type: application/json;charset=UTF-8&#xd;
+content-length: 2&#xd;
+vary: Origin&#xd;
+vary: Access-Control-Request-Method&#xd;
+vary: Access-Control-Request-Headers&#xd;
+cache-control: no-cache, no-store, max-age=0, must-revalidate&#xd;
+pragma: no-cache&#xd;
+expires: 0&#xd;
+x-content-type-options: nosniff&#xd;
+strict-transport-security: max-age=31536000 ; includeSubDomains&#xd;
+x-frame-options: DENY&#xd;
+x-xss-protection: 1 ; mode=block&#xd;
+referrer-policy: no-referrer&#xd;
+x-ua-compatible: IE=11</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+    <textPostContent><![CDATA[{"train":{"trainSymbol":"91X","originDate":"2025-10-26","locSequenceNumber":40,"linkSequenceNumber":1},"plannedDFLCBlocks":[],"stationCode":"242H","equipment":[{"initial":"VULX","number":"0000022473","classCode":"P21"},{"initial":"VULX","number":"0000022013","classCode":"P21"},{"initial":"VULX","number":"0000024431","classCode":"P21"},{"initial":"VULX","number":"0000007031","classCode":"P21"},{"initial":"VULX","number":"0000023140","classCode":"P21"},{"initial":"VULX","number":"0000023829","classCode":"P21"},{"initial":"VULX","number":"0000023350","classCode":"P21"},{"initial":"VULX","number":"0000023758","classCode":"P21"},{"initial":"VULX","number":"0000022533","classCode":"P21"},{"initial":"VULX","number":"0000004620","classCode":"P21"},{"initial":"VULX","number":"0000022345","classCode":"P21"},{"initial":"ITFX","number":"0000005698","classCode":"P21"},{"initial":"VULX","number":"0000007063","classCode":"P21"},{"initial":"VULX","number":"0000022547","classCode":"P21"},{"initial":"VULX","number":"0000023460","classCode":"P21"},{"initial":"VULX","number":"0000022354","classCode":"P21"},{"initial":"VULX","number":"0000022376","classCode":"P21"},{"initial":"FRKX","number":"0000000098","classCode":"P21"},{"initial":"VULX","number":"0000022186","classCode":"P21"},{"initial":"ITFX","number":"0000005654","classCode":"P21"},{"initial":"VULX","number":"0000023777","classCode":"P21"},{"initial":"VULX","number":"0000009629","classCode":"P21"},{"initial":"ITFX","number":"0000005621","classCode":"P21"},{"initial":"VULX","number":"0000004642","classCode":"P21"},{"initial":"VULX","number":"0000024405","classCode":"P21"},{"initial":"VULX","number":"0000023806","classCode":"P21"},{"initial":"VULX","number":"0000022061","classCode":"P21"},{"initial":"VULX","number":"0000022401","classCode":"P21"},{"initial":"VULX","number":"0000023340","classCode":"P21"},{"initial":"ITFX","number":"0000005647","classCode":"P21"},{"initial":"VULX","number":"0000002118","classCode":"P21"},{"initial":"CKIX","number":"0000000129","classCode":"P21"},{"initial":"ITFX","number":"0000051066","classCode":"P21"},{"initial":"CKIX","number":"0000000113","classCode":"P21"},{"initial":"CKIX","number":"0000000149","classCode":"P21"},{"initial":"CKIX","number":"0000000114","classCode":"P21"},{"initial":"ITFX","number":"0000051058","classCode":"P21"},{"initial":"ITFX","number":"0000051056","classCode":"P21"},{"initial":"ITFX","number":"0000051070","classCode":"P21"},{"initial":"ITFX","number":"0000051079","classCode":"P21"},{"initial":"CIGX","number":"0000802887","classCode":"P21"},{"initial":"CIGX","number":"0000803406","classCode":"P21"},{"initial":"CIGX","number":"0000803967","classCode":"P21"},{"initial":"CMEX","number":"0000100300","classCode":"P21"},{"initial":"CIGX","number":"0000804712","classCode":"P21"},{"initial":"CIGX","number":"0000803948","classCode":"P21"}]}]]></textPostContent>
+</http-action>

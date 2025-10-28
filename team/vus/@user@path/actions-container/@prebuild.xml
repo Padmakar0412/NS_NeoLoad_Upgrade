@@ -1,0 +1,11 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="Prebuild" pacingEnd="0" pacingMode="MODE_NO_PACING"
+    pacingStart="0" pacingValue="0" slaProfileEnabled="false"
+    uid="864a2329-2857-4762-9f8a-f9857ad96261" weightsEnabled="false">
+    <weighted-embedded-action uid="37f925f2-16b7-49a3-be89-6e1a4ab3e5fd"/>
+    <weighted-embedded-action uid="80439b54-b9cf-4d75-b157-6b4cb7e63b67"/>
+    <weighted-embedded-action uid="fc70c4cc-99ff-4355-bd58-c40619ec0c16"/>
+    <weighted-embedded-action uid="c446662d-b340-4b34-9827-1ac31b968bde"/>
+    <weighted-embedded-action uid="3c8e14a0-3fae-4274-99db-c13e20c56458"/>
+    <weighted-embedded-action uid="8fe0fe5d-005a-47a8-ab23-20b551e8fa68"/>
+</basic-logical-action-container>

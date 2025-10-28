@@ -1,0 +1,556 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false"
+    name="/api/application/screen/section/PRECISION_TRAIN_BUILD"
+    playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/80439b54-b9cf-4d75-b157-6b4cb7e63b67.zip"
+    slaProfileEnabled="false" thinkTime="0"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="80439b54-b9cf-4d75-b157-6b4cb7e63b67">
+    <embedded-action>4a7f3c39-4b10-4d36-a84e-d5630a398885</embedded-action>
+    <embedded-action>693c21cf-cb77-48f2-9d1b-351be4ada20a</embedded-action>
+    <embedded-action>2f35721a-5b9a-4473-b97c-8ee49697bc32</embedded-action>
+    <embedded-action>206eaccb-9bfb-4d63-a824-231452c07b16</embedded-action>
+    <embedded-action>02503e24-93e5-42e2-90f8-170cc37f3b0c</embedded-action>
+    <embedded-action>64a21d1e-a6b5-4ace-9110-7ccb62832ebb</embedded-action>
+    <embedded-action>674736f3-bc2d-4b38-8ea1-b425c36de877</embedded-action>
+    <embedded-action>ae9f1043-e24a-45ea-bbe5-1ef5ff7ee7dc</embedded-action>
+    <embedded-action>2debd424-ebcb-492b-a1f2-519b951d7c73</embedded-action>
+    <embedded-action>7c5b6ac7-2d99-4e56-8923-511fa8692802</embedded-action>
+    <embedded-action>f085684f-2296-4877-a6f0-e7e93e909c80</embedded-action>
+    <embedded-action>56474359-77c3-41db-aba0-6590d6194157</embedded-action>
+    <embedded-action>be3c42d4-74f9-4ccd-8fff-6ed47ba3e577</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_80439b54-b9cf-4d75-b157-6b4cb7e63b67.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="application/json;charset=UTF-8"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET"
+    name="/api/application/screen/section/PRECISION_TRAIN_BUILD"
+    path="/api/application/screen/section/PRECISION_TRAIN_BUILD"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/80439b54-b9cf-4d75-b157-6b4cb7e63b67.zip"
+    recordedResponseCode="200" responseSize="246"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="4a7f3c39-4b10-4d36-a84e-d5630a398885" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_4a7f3c39-4b10-4d36-a84e-d5630a398885</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_4a7f3c39-4b10-4d36-a84e-d5630a398885.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/precision-train-build/prebuild"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="9796a227f29e4cbd38e610c794426b8b=55b84a249c9c9eda1013d1284408f690; jwt=eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJYN004UCIsInBlcm1pc3Npb25zIjpbIklUUEFETUlOIiwiVFlFU19VU0VSIiwiVFJBSU5fUkVQT1JUSU5HX1dSSVRFIiwiVFJBSU5fUkVQT1JUSU5HIiwiTUFSU0hBTExJTkdfV1JJVEUiLCJTVEFUSU9OX1RSQUNLX1dSSVRFIiwiRklFTERfT1BTX1dSSVRFIl0sIndvcmtTdGF0ZSI6IiIsInJhY2YiOiJYN004UCIsIndvcmtDaXR5IjoiIiwibmFtZSI6IlVzZXIgWDdNOFAiLCJwb3NpdGlvbiI6IiIsImRlcGFydG1lbnQiOiIiLCJqb2IiOiIiLCJleHAiOjE3NjE2NDY1ODIsImlhdCI6MTc2MTU5MjU4Mn0.FSiJ6bPwk4EU604wIHf61xX5OwFOe-BfsK4pVRZhZdyPXg_EEW2rGzAuwkqy3Cu7BFYuylpKvnSuE3UYfYtpXNPRQsTtAQBdoZEV43y_xeCO53VGAEi41xeQ19nw7oR0ZG0CSaQPsSXWvwLVX3xTe13quMuMzNSd53qHrrYpRQH8RnyLAjaHh64R8thh8wHCq6vNYkfxJhEPQ0lpjt8S5Z2N76GR8CfeG3WX6iV4wHNEGytfDdfJJfIOiTgNOnyrj0EB9afOa9k6_PlAaQ78eYrcy2PYyQM5B2kLkwKxOS7LjIGkXDEIvPB6cXTjR-TmHiSjqz5lILE6yY4yQ8TM_g; _dd_s=rum=0&amp;expire=1761593495092&amp;logs=0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="priority" value="u=1, i"/>
+    <header name="accept" value="application/json, text/plain, */*"/>
+    <header name="authorization" value="Bearer eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJYN004UCIsInBlcm1pc3Npb25zIjpbIklUUEFETUlOIiwiVFlFU19VU0VSIiwiVFJBSU5fUkVQT1JUSU5HX1dSSVRFIiwiVFJBSU5fUkVQT1JUSU5HIiwiTUFSU0hBTExJTkdfV1JJVEUiLCJTVEFUSU9OX1RSQUNLX1dSSVRFIiwiRklFTERfT1BTX1dSSVRFIl0sIndvcmtTdGF0ZSI6IiIsInJhY2YiOiJYN004UCIsIndvcmtDaXR5IjoiIiwibmFtZSI6IlVzZXIgWDdNOFAiLCJwb3NpdGlvbiI6IiIsImRlcGFydG1lbnQiOiIiLCJqb2IiOiIiLCJleHAiOjE3NjE2NDY1ODIsImlhdCI6MTc2MTU5MjU4Mn0.FSiJ6bPwk4EU604wIHf61xX5OwFOe-BfsK4pVRZhZdyPXg_EEW2rGzAuwkqy3Cu7BFYuylpKvnSuE3UYfYtpXNPRQsTtAQBdoZEV43y_xeCO53VGAEi41xeQ19nw7oR0ZG0CSaQPsSXWvwLVX3xTe13quMuMzNSd53qHrrYpRQH8RnyLAjaHh64R8thh8wHCq6vNYkfxJhEPQ0lpjt8S5Z2N76GR8CfeG3WX6iV4wHNEGytfDdfJJfIOiTgNOnyrj0EB9afOa9k6_PlAaQ78eYrcy2PYyQM5B2kLkwKxOS7LjIGkXDEIvPB6cXTjR-TmHiSjqz5lILE6yY4yQ8TM_g"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="empty"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Mon, 27 Oct 2025 19:16:35 GMT&#xd;
+content-type: application/json;charset=UTF-8&#xd;
+content-length: 246&#xd;
+vary: Origin&#xd;
+vary: Access-Control-Request-Method&#xd;
+vary: Access-Control-Request-Headers&#xd;
+cache-control: no-cache, no-store, max-age=0, must-revalidate&#xd;
+pragma: no-cache&#xd;
+expires: 0&#xd;
+x-content-type-options: nosniff&#xd;
+strict-transport-security: max-age=31536000 ; includeSubDomains&#xd;
+x-frame-options: DENY&#xd;
+x-xss-protection: 1 ; mode=block&#xd;
+referrer-policy: no-referrer&#xd;
+x-ua-compatible: IE=11</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/svg+xml"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET"
+    name="/precision-train-build/assets/image/menu-icons/account_circle.svg"
+    path="/precision-train-build/assets/image/menu-icons/account_circle.svg"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/80439b54-b9cf-4d75-b157-6b4cb7e63b67.zip"
+    recordedResponseCode="200" responseSize="549"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="693c21cf-cb77-48f2-9d1b-351be4ada20a" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_693c21cf-cb77-48f2-9d1b-351be4ada20a.xml</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_693c21cf-cb77-48f2-9d1b-351be4ada20a.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/precision-train-build/prebuild"/>
+    <header name="if-none-match" value="&quot;68f7a869-225&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="9796a227f29e4cbd38e610c794426b8b=55b84a249c9c9eda1013d1284408f690; jwt=eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJYN004UCIsInBlcm1pc3Npb25zIjpbIklUUEFETUlOIiwiVFlFU19VU0VSIiwiVFJBSU5fUkVQT1JUSU5HX1dSSVRFIiwiVFJBSU5fUkVQT1JUSU5HIiwiTUFSU0hBTExJTkdfV1JJVEUiLCJTVEFUSU9OX1RSQUNLX1dSSVRFIiwiRklFTERfT1BTX1dSSVRFIl0sIndvcmtTdGF0ZSI6IiIsInJhY2YiOiJYN004UCIsIndvcmtDaXR5IjoiIiwibmFtZSI6IlVzZXIgWDdNOFAiLCJwb3NpdGlvbiI6IiIsImRlcGFydG1lbnQiOiIiLCJqb2IiOiIiLCJleHAiOjE3NjE2NDY1ODIsImlhdCI6MTc2MTU5MjU4Mn0.FSiJ6bPwk4EU604wIHf61xX5OwFOe-BfsK4pVRZhZdyPXg_EEW2rGzAuwkqy3Cu7BFYuylpKvnSuE3UYfYtpXNPRQsTtAQBdoZEV43y_xeCO53VGAEi41xeQ19nw7oR0ZG0CSaQPsSXWvwLVX3xTe13quMuMzNSd53qHrrYpRQH8RnyLAjaHh64R8thh8wHCq6vNYkfxJhEPQ0lpjt8S5Z2N76GR8CfeG3WX6iV4wHNEGytfDdfJJfIOiTgNOnyrj0EB9afOa9k6_PlAaQ78eYrcy2PYyQM5B2kLkwKxOS7LjIGkXDEIvPB6cXTjR-TmHiSjqz5lILE6yY4yQ8TM_g; _dd_s=rum=0&amp;expire=1761593495092&amp;logs=0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="priority" value="u=1, i"/>
+    <header name="accept" value="application/json, text/plain, */*"/>
+    <header name="authorization" value="Bearer eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJYN004UCIsInBlcm1pc3Npb25zIjpbIklUUEFETUlOIiwiVFlFU19VU0VSIiwiVFJBSU5fUkVQT1JUSU5HX1dSSVRFIiwiVFJBSU5fUkVQT1JUSU5HIiwiTUFSU0hBTExJTkdfV1JJVEUiLCJTVEFUSU9OX1RSQUNLX1dSSVRFIiwiRklFTERfT1BTX1dSSVRFIl0sIndvcmtTdGF0ZSI6IiIsInJhY2YiOiJYN004UCIsIndvcmtDaXR5IjoiIiwibmFtZSI6IlVzZXIgWDdNOFAiLCJwb3NpdGlvbiI6IiIsImRlcGFydG1lbnQiOiIiLCJqb2IiOiIiLCJleHAiOjE3NjE2NDY1ODIsImlhdCI6MTc2MTU5MjU4Mn0.FSiJ6bPwk4EU604wIHf61xX5OwFOe-BfsK4pVRZhZdyPXg_EEW2rGzAuwkqy3Cu7BFYuylpKvnSuE3UYfYtpXNPRQsTtAQBdoZEV43y_xeCO53VGAEi41xeQ19nw7oR0ZG0CSaQPsSXWvwLVX3xTe13quMuMzNSd53qHrrYpRQH8RnyLAjaHh64R8thh8wHCq6vNYkfxJhEPQ0lpjt8S5Z2N76GR8CfeG3WX6iV4wHNEGytfDdfJJfIOiTgNOnyrj0EB9afOa9k6_PlAaQ78eYrcy2PYyQM5B2kLkwKxOS7LjIGkXDEIvPB6cXTjR-TmHiSjqz5lILE6yY4yQ8TM_g"/>
+    <header name="if-modified-since" value="Tue, 21 Oct 2025 15:36:09 GMT"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="empty"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Mon, 27 Oct 2025 19:16:35 GMT&#xd;
+content-type: image/svg+xml&#xd;
+content-length: 549&#xd;
+last-modified: Thu, 23 Oct 2025 23:41:49 GMT&#xd;
+etag: "68fabd3d-225"&#xd;
+x-ua-compatible: IE=11&#xd;
+accept-ranges: bytes&#xd;
+x-ua-compatible: IE=11</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/precision-train-build/7329.5d022db83f69c26f.js"
+    path="/precision-train-build/7329.5d022db83f69c26f.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/80439b54-b9cf-4d75-b157-6b4cb7e63b67.zip"
+    recordedResponseCode="200" responseSize="984835"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="2f35721a-5b9a-4473-b97c-8ee49697bc32" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_2f35721a-5b9a-4473-b97c-8ee49697bc32</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_2f35721a-5b9a-4473-b97c-8ee49697bc32.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/precision-train-build/prebuild"/>
+    <header name="if-none-match" value="W/&quot;68f7a869-f0703&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="9796a227f29e4cbd38e610c794426b8b=55b84a249c9c9eda1013d1284408f690; jwt=eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJYN004UCIsInBlcm1pc3Npb25zIjpbIklUUEFETUlOIiwiVFlFU19VU0VSIiwiVFJBSU5fUkVQT1JUSU5HX1dSSVRFIiwiVFJBSU5fUkVQT1JUSU5HIiwiTUFSU0hBTExJTkdfV1JJVEUiLCJTVEFUSU9OX1RSQUNLX1dSSVRFIiwiRklFTERfT1BTX1dSSVRFIl0sIndvcmtTdGF0ZSI6IiIsInJhY2YiOiJYN004UCIsIndvcmtDaXR5IjoiIiwibmFtZSI6IlVzZXIgWDdNOFAiLCJwb3NpdGlvbiI6IiIsImRlcGFydG1lbnQiOiIiLCJqb2IiOiIiLCJleHAiOjE3NjE2NDY1ODIsImlhdCI6MTc2MTU5MjU4Mn0.FSiJ6bPwk4EU604wIHf61xX5OwFOe-BfsK4pVRZhZdyPXg_EEW2rGzAuwkqy3Cu7BFYuylpKvnSuE3UYfYtpXNPRQsTtAQBdoZEV43y_xeCO53VGAEi41xeQ19nw7oR0ZG0CSaQPsSXWvwLVX3xTe13quMuMzNSd53qHrrYpRQH8RnyLAjaHh64R8thh8wHCq6vNYkfxJhEPQ0lpjt8S5Z2N76GR8CfeG3WX6iV4wHNEGytfDdfJJfIOiTgNOnyrj0EB9afOa9k6_PlAaQ78eYrcy2PYyQM5B2kLkwKxOS7LjIGkXDEIvPB6cXTjR-TmHiSjqz5lILE6yY4yQ8TM_g; _dd_s=rum=0&amp;expire=1761593495092&amp;logs=0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="if-modified-since" value="Tue, 21 Oct 2025 15:36:09 GMT"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Mon, 27 Oct 2025 19:16:35 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 23 Oct 2025 23:41:49 GMT&#xd;
+etag: W/"68fabd3d-f0703"&#xd;
+x-ua-compatible: IE=11&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/precision-train-build/6745.f380c458a01ed531.js"
+    path="/precision-train-build/6745.f380c458a01ed531.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/80439b54-b9cf-4d75-b157-6b4cb7e63b67.zip"
+    recordedResponseCode="200" responseSize="909964"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="206eaccb-9bfb-4d63-a824-231452c07b16" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_206eaccb-9bfb-4d63-a824-231452c07b16</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_206eaccb-9bfb-4d63-a824-231452c07b16.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/precision-train-build/prebuild"/>
+    <header name="if-none-match" value="W/&quot;68f7a869-de28c&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="9796a227f29e4cbd38e610c794426b8b=55b84a249c9c9eda1013d1284408f690; jwt=eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJYN004UCIsInBlcm1pc3Npb25zIjpbIklUUEFETUlOIiwiVFlFU19VU0VSIiwiVFJBSU5fUkVQT1JUSU5HX1dSSVRFIiwiVFJBSU5fUkVQT1JUSU5HIiwiTUFSU0hBTExJTkdfV1JJVEUiLCJTVEFUSU9OX1RSQUNLX1dSSVRFIiwiRklFTERfT1BTX1dSSVRFIl0sIndvcmtTdGF0ZSI6IiIsInJhY2YiOiJYN004UCIsIndvcmtDaXR5IjoiIiwibmFtZSI6IlVzZXIgWDdNOFAiLCJwb3NpdGlvbiI6IiIsImRlcGFydG1lbnQiOiIiLCJqb2IiOiIiLCJleHAiOjE3NjE2NDY1ODIsImlhdCI6MTc2MTU5MjU4Mn0.FSiJ6bPwk4EU604wIHf61xX5OwFOe-BfsK4pVRZhZdyPXg_EEW2rGzAuwkqy3Cu7BFYuylpKvnSuE3UYfYtpXNPRQsTtAQBdoZEV43y_xeCO53VGAEi41xeQ19nw7oR0ZG0CSaQPsSXWvwLVX3xTe13quMuMzNSd53qHrrYpRQH8RnyLAjaHh64R8thh8wHCq6vNYkfxJhEPQ0lpjt8S5Z2N76GR8CfeG3WX6iV4wHNEGytfDdfJJfIOiTgNOnyrj0EB9afOa9k6_PlAaQ78eYrcy2PYyQM5B2kLkwKxOS7LjIGkXDEIvPB6cXTjR-TmHiSjqz5lILE6yY4yQ8TM_g; _dd_s=rum=0&amp;expire=1761593495092&amp;logs=0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="if-modified-since" value="Tue, 21 Oct 2025 15:36:09 GMT"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Mon, 27 Oct 2025 19:16:35 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 23 Oct 2025 23:41:49 GMT&#xd;
+etag: W/"68fabd3d-de28c"&#xd;
+x-ua-compatible: IE=11&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/precision-train-build/605.f06e0803b71ad9ef.js"
+    path="/precision-train-build/605.f06e0803b71ad9ef.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/80439b54-b9cf-4d75-b157-6b4cb7e63b67.zip"
+    recordedResponseCode="200" responseSize="939612"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="02503e24-93e5-42e2-90f8-170cc37f3b0c" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_02503e24-93e5-42e2-90f8-170cc37f3b0c</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_02503e24-93e5-42e2-90f8-170cc37f3b0c.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/precision-train-build/prebuild"/>
+    <header name="if-none-match" value="W/&quot;68f7a869-e565c&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="9796a227f29e4cbd38e610c794426b8b=55b84a249c9c9eda1013d1284408f690; jwt=eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJYN004UCIsInBlcm1pc3Npb25zIjpbIklUUEFETUlOIiwiVFlFU19VU0VSIiwiVFJBSU5fUkVQT1JUSU5HX1dSSVRFIiwiVFJBSU5fUkVQT1JUSU5HIiwiTUFSU0hBTExJTkdfV1JJVEUiLCJTVEFUSU9OX1RSQUNLX1dSSVRFIiwiRklFTERfT1BTX1dSSVRFIl0sIndvcmtTdGF0ZSI6IiIsInJhY2YiOiJYN004UCIsIndvcmtDaXR5IjoiIiwibmFtZSI6IlVzZXIgWDdNOFAiLCJwb3NpdGlvbiI6IiIsImRlcGFydG1lbnQiOiIiLCJqb2IiOiIiLCJleHAiOjE3NjE2NDY1ODIsImlhdCI6MTc2MTU5MjU4Mn0.FSiJ6bPwk4EU604wIHf61xX5OwFOe-BfsK4pVRZhZdyPXg_EEW2rGzAuwkqy3Cu7BFYuylpKvnSuE3UYfYtpXNPRQsTtAQBdoZEV43y_xeCO53VGAEi41xeQ19nw7oR0ZG0CSaQPsSXWvwLVX3xTe13quMuMzNSd53qHrrYpRQH8RnyLAjaHh64R8thh8wHCq6vNYkfxJhEPQ0lpjt8S5Z2N76GR8CfeG3WX6iV4wHNEGytfDdfJJfIOiTgNOnyrj0EB9afOa9k6_PlAaQ78eYrcy2PYyQM5B2kLkwKxOS7LjIGkXDEIvPB6cXTjR-TmHiSjqz5lILE6yY4yQ8TM_g; _dd_s=rum=0&amp;expire=1761593495092&amp;logs=0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="if-modified-since" value="Tue, 21 Oct 2025 15:36:09 GMT"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Mon, 27 Oct 2025 19:16:35 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 23 Oct 2025 23:41:49 GMT&#xd;
+etag: W/"68fabd3d-e565c"&#xd;
+x-ua-compatible: IE=11&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/precision-train-build/403.92af21657e0c81f5.js"
+    path="/precision-train-build/403.92af21657e0c81f5.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/80439b54-b9cf-4d75-b157-6b4cb7e63b67.zip"
+    recordedResponseCode="200" responseSize="979952"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="64a21d1e-a6b5-4ace-9110-7ccb62832ebb" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_64a21d1e-a6b5-4ace-9110-7ccb62832ebb</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_64a21d1e-a6b5-4ace-9110-7ccb62832ebb.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/precision-train-build/prebuild"/>
+    <header name="if-none-match" value="W/&quot;68f7a869-ef3f0&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="9796a227f29e4cbd38e610c794426b8b=55b84a249c9c9eda1013d1284408f690; jwt=eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJYN004UCIsInBlcm1pc3Npb25zIjpbIklUUEFETUlOIiwiVFlFU19VU0VSIiwiVFJBSU5fUkVQT1JUSU5HX1dSSVRFIiwiVFJBSU5fUkVQT1JUSU5HIiwiTUFSU0hBTExJTkdfV1JJVEUiLCJTVEFUSU9OX1RSQUNLX1dSSVRFIiwiRklFTERfT1BTX1dSSVRFIl0sIndvcmtTdGF0ZSI6IiIsInJhY2YiOiJYN004UCIsIndvcmtDaXR5IjoiIiwibmFtZSI6IlVzZXIgWDdNOFAiLCJwb3NpdGlvbiI6IiIsImRlcGFydG1lbnQiOiIiLCJqb2IiOiIiLCJleHAiOjE3NjE2NDY1ODIsImlhdCI6MTc2MTU5MjU4Mn0.FSiJ6bPwk4EU604wIHf61xX5OwFOe-BfsK4pVRZhZdyPXg_EEW2rGzAuwkqy3Cu7BFYuylpKvnSuE3UYfYtpXNPRQsTtAQBdoZEV43y_xeCO53VGAEi41xeQ19nw7oR0ZG0CSaQPsSXWvwLVX3xTe13quMuMzNSd53qHrrYpRQH8RnyLAjaHh64R8thh8wHCq6vNYkfxJhEPQ0lpjt8S5Z2N76GR8CfeG3WX6iV4wHNEGytfDdfJJfIOiTgNOnyrj0EB9afOa9k6_PlAaQ78eYrcy2PYyQM5B2kLkwKxOS7LjIGkXDEIvPB6cXTjR-TmHiSjqz5lILE6yY4yQ8TM_g; _dd_s=rum=0&amp;expire=1761593495092&amp;logs=0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="if-modified-since" value="Tue, 21 Oct 2025 15:36:09 GMT"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Mon, 27 Oct 2025 19:16:35 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 23 Oct 2025 23:41:49 GMT&#xd;
+etag: W/"68fabd3d-ef3f0"&#xd;
+x-ua-compatible: IE=11&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/precision-train-build/8953.ae3e64c60f0e5857.js"
+    path="/precision-train-build/8953.ae3e64c60f0e5857.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/80439b54-b9cf-4d75-b157-6b4cb7e63b67.zip"
+    recordedResponseCode="200" responseSize="1025541"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="674736f3-bc2d-4b38-8ea1-b425c36de877" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_674736f3-bc2d-4b38-8ea1-b425c36de877</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_674736f3-bc2d-4b38-8ea1-b425c36de877.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/precision-train-build/prebuild"/>
+    <header name="if-none-match" value="W/&quot;68f7a869-fa605&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="9796a227f29e4cbd38e610c794426b8b=55b84a249c9c9eda1013d1284408f690; jwt=eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJYN004UCIsInBlcm1pc3Npb25zIjpbIklUUEFETUlOIiwiVFlFU19VU0VSIiwiVFJBSU5fUkVQT1JUSU5HX1dSSVRFIiwiVFJBSU5fUkVQT1JUSU5HIiwiTUFSU0hBTExJTkdfV1JJVEUiLCJTVEFUSU9OX1RSQUNLX1dSSVRFIiwiRklFTERfT1BTX1dSSVRFIl0sIndvcmtTdGF0ZSI6IiIsInJhY2YiOiJYN004UCIsIndvcmtDaXR5IjoiIiwibmFtZSI6IlVzZXIgWDdNOFAiLCJwb3NpdGlvbiI6IiIsImRlcGFydG1lbnQiOiIiLCJqb2IiOiIiLCJleHAiOjE3NjE2NDY1ODIsImlhdCI6MTc2MTU5MjU4Mn0.FSiJ6bPwk4EU604wIHf61xX5OwFOe-BfsK4pVRZhZdyPXg_EEW2rGzAuwkqy3Cu7BFYuylpKvnSuE3UYfYtpXNPRQsTtAQBdoZEV43y_xeCO53VGAEi41xeQ19nw7oR0ZG0CSaQPsSXWvwLVX3xTe13quMuMzNSd53qHrrYpRQH8RnyLAjaHh64R8thh8wHCq6vNYkfxJhEPQ0lpjt8S5Z2N76GR8CfeG3WX6iV4wHNEGytfDdfJJfIOiTgNOnyrj0EB9afOa9k6_PlAaQ78eYrcy2PYyQM5B2kLkwKxOS7LjIGkXDEIvPB6cXTjR-TmHiSjqz5lILE6yY4yQ8TM_g; _dd_s=rum=0&amp;expire=1761593495092&amp;logs=0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="if-modified-since" value="Tue, 21 Oct 2025 15:36:09 GMT"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Mon, 27 Oct 2025 19:16:35 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 23 Oct 2025 23:41:49 GMT&#xd;
+etag: W/"68fabd3d-fa605"&#xd;
+x-ua-compatible: IE=11&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/precision-train-build/6372.7ec832925cd98889.js"
+    path="/precision-train-build/6372.7ec832925cd98889.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/80439b54-b9cf-4d75-b157-6b4cb7e63b67.zip"
+    recordedResponseCode="200" responseSize="1737286"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="ae9f1043-e24a-45ea-bbe5-1ef5ff7ee7dc" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_ae9f1043-e24a-45ea-bbe5-1ef5ff7ee7dc</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_ae9f1043-e24a-45ea-bbe5-1ef5ff7ee7dc.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/precision-train-build/prebuild"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="9796a227f29e4cbd38e610c794426b8b=55b84a249c9c9eda1013d1284408f690; jwt=eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJYN004UCIsInBlcm1pc3Npb25zIjpbIklUUEFETUlOIiwiVFlFU19VU0VSIiwiVFJBSU5fUkVQT1JUSU5HX1dSSVRFIiwiVFJBSU5fUkVQT1JUSU5HIiwiTUFSU0hBTExJTkdfV1JJVEUiLCJTVEFUSU9OX1RSQUNLX1dSSVRFIiwiRklFTERfT1BTX1dSSVRFIl0sIndvcmtTdGF0ZSI6IiIsInJhY2YiOiJYN004UCIsIndvcmtDaXR5IjoiIiwibmFtZSI6IlVzZXIgWDdNOFAiLCJwb3NpdGlvbiI6IiIsImRlcGFydG1lbnQiOiIiLCJqb2IiOiIiLCJleHAiOjE3NjE2NDY1ODIsImlhdCI6MTc2MTU5MjU4Mn0.FSiJ6bPwk4EU604wIHf61xX5OwFOe-BfsK4pVRZhZdyPXg_EEW2rGzAuwkqy3Cu7BFYuylpKvnSuE3UYfYtpXNPRQsTtAQBdoZEV43y_xeCO53VGAEi41xeQ19nw7oR0ZG0CSaQPsSXWvwLVX3xTe13quMuMzNSd53qHrrYpRQH8RnyLAjaHh64R8thh8wHCq6vNYkfxJhEPQ0lpjt8S5Z2N76GR8CfeG3WX6iV4wHNEGytfDdfJJfIOiTgNOnyrj0EB9afOa9k6_PlAaQ78eYrcy2PYyQM5B2kLkwKxOS7LjIGkXDEIvPB6cXTjR-TmHiSjqz5lILE6yY4yQ8TM_g; _dd_s=rum=0&amp;expire=1761593495092&amp;logs=0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Mon, 27 Oct 2025 19:16:35 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 23 Oct 2025 23:41:49 GMT&#xd;
+etag: W/"68fabd3d-1a8246"&#xd;
+x-ua-compatible: IE=11&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/precision-train-build/2934.e2e5128460e93450.js"
+    path="/precision-train-build/2934.e2e5128460e93450.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/80439b54-b9cf-4d75-b157-6b4cb7e63b67.zip"
+    recordedResponseCode="200" responseSize="940954"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="2debd424-ebcb-492b-a1f2-519b951d7c73" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_2debd424-ebcb-492b-a1f2-519b951d7c73</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_2debd424-ebcb-492b-a1f2-519b951d7c73.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/precision-train-build/prebuild"/>
+    <header name="if-none-match" value="W/&quot;68f7a869-e5b9a&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="9796a227f29e4cbd38e610c794426b8b=55b84a249c9c9eda1013d1284408f690; jwt=eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJYN004UCIsInBlcm1pc3Npb25zIjpbIklUUEFETUlOIiwiVFlFU19VU0VSIiwiVFJBSU5fUkVQT1JUSU5HX1dSSVRFIiwiVFJBSU5fUkVQT1JUSU5HIiwiTUFSU0hBTExJTkdfV1JJVEUiLCJTVEFUSU9OX1RSQUNLX1dSSVRFIiwiRklFTERfT1BTX1dSSVRFIl0sIndvcmtTdGF0ZSI6IiIsInJhY2YiOiJYN004UCIsIndvcmtDaXR5IjoiIiwibmFtZSI6IlVzZXIgWDdNOFAiLCJwb3NpdGlvbiI6IiIsImRlcGFydG1lbnQiOiIiLCJqb2IiOiIiLCJleHAiOjE3NjE2NDY1ODIsImlhdCI6MTc2MTU5MjU4Mn0.FSiJ6bPwk4EU604wIHf61xX5OwFOe-BfsK4pVRZhZdyPXg_EEW2rGzAuwkqy3Cu7BFYuylpKvnSuE3UYfYtpXNPRQsTtAQBdoZEV43y_xeCO53VGAEi41xeQ19nw7oR0ZG0CSaQPsSXWvwLVX3xTe13quMuMzNSd53qHrrYpRQH8RnyLAjaHh64R8thh8wHCq6vNYkfxJhEPQ0lpjt8S5Z2N76GR8CfeG3WX6iV4wHNEGytfDdfJJfIOiTgNOnyrj0EB9afOa9k6_PlAaQ78eYrcy2PYyQM5B2kLkwKxOS7LjIGkXDEIvPB6cXTjR-TmHiSjqz5lILE6yY4yQ8TM_g; _dd_s=rum=0&amp;expire=1761593495092&amp;logs=0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="if-modified-since" value="Tue, 21 Oct 2025 15:36:09 GMT"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Mon, 27 Oct 2025 19:16:35 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Thu, 23 Oct 2025 23:41:49 GMT&#xd;
+etag: W/"68fabd3d-e5b9a"&#xd;
+x-ua-compatible: IE=11&#xd;
+x-ua-compatible: IE=11&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/png"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET"
+    name="/precision-train-build/assets/image/tyes-logo-white.png"
+    path="/precision-train-build/assets/image/tyes-logo-white.png"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/80439b54-b9cf-4d75-b157-6b4cb7e63b67.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="7c5b6ac7-2d99-4e56-8923-511fa8692802" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_7c5b6ac7-2d99-4e56-8923-511fa8692802.png</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_7c5b6ac7-2d99-4e56-8923-511fa8692802.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/precision-train-build/prebuild"/>
+    <header name="if-none-match" value="&quot;68f7a869-5463&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="9796a227f29e4cbd38e610c794426b8b=55b84a249c9c9eda1013d1284408f690; jwt=eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJYN004UCIsInBlcm1pc3Npb25zIjpbIklUUEFETUlOIiwiVFlFU19VU0VSIiwiVFJBSU5fUkVQT1JUSU5HX1dSSVRFIiwiVFJBSU5fUkVQT1JUSU5HIiwiTUFSU0hBTExJTkdfV1JJVEUiLCJTVEFUSU9OX1RSQUNLX1dSSVRFIiwiRklFTERfT1BTX1dSSVRFIl0sIndvcmtTdGF0ZSI6IiIsInJhY2YiOiJYN004UCIsIndvcmtDaXR5IjoiIiwibmFtZSI6IlVzZXIgWDdNOFAiLCJwb3NpdGlvbiI6IiIsImRlcGFydG1lbnQiOiIiLCJqb2IiOiIiLCJleHAiOjE3NjE2NDY1ODIsImlhdCI6MTc2MTU5MjU4Mn0.FSiJ6bPwk4EU604wIHf61xX5OwFOe-BfsK4pVRZhZdyPXg_EEW2rGzAuwkqy3Cu7BFYuylpKvnSuE3UYfYtpXNPRQsTtAQBdoZEV43y_xeCO53VGAEi41xeQ19nw7oR0ZG0CSaQPsSXWvwLVX3xTe13quMuMzNSd53qHrrYpRQH8RnyLAjaHh64R8thh8wHCq6vNYkfxJhEPQ0lpjt8S5Z2N76GR8CfeG3WX6iV4wHNEGytfDdfJJfIOiTgNOnyrj0EB9afOa9k6_PlAaQ78eYrcy2PYyQM5B2kLkwKxOS7LjIGkXDEIvPB6cXTjR-TmHiSjqz5lILE6yY4yQ8TM_g; _dd_s=rum=0&amp;expire=1761593495092&amp;logs=0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="priority" value="i"/>
+    <header name="accept" value="image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="if-modified-since" value="Tue, 21 Oct 2025 15:36:09 GMT"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Mon, 27 Oct 2025 19:16:35 GMT&#xd;
+content-type: image/png&#xd;
+content-length: 21603&#xd;
+last-modified: Thu, 23 Oct 2025 23:41:49 GMT&#xd;
+etag: "68fabd3d-5463"&#xd;
+x-ua-compatible: IE=11&#xd;
+accept-ranges: bytes&#xd;
+x-ua-compatible: IE=11</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="font/woff"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET"
+    name="/precision-train-build/Lato-Regular.2fe2df8844fda0a1.woff"
+    path="/precision-train-build/Lato-Regular.2fe2df8844fda0a1.woff"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/80439b54-b9cf-4d75-b157-6b4cb7e63b67.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="f085684f-2296-4877-a6f0-e7e93e909c80" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_f085684f-2296-4877-a6f0-e7e93e909c80</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_f085684f-2296-4877-a6f0-e7e93e909c80.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/precision-train-build/styles.7b9178e7681f51b4.css"/>
+    <header name="if-none-match" value="&quot;68f7a869-4b7c8&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="9796a227f29e4cbd38e610c794426b8b=55b84a249c9c9eda1013d1284408f690; jwt=eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJYN004UCIsInBlcm1pc3Npb25zIjpbIklUUEFETUlOIiwiVFlFU19VU0VSIiwiVFJBSU5fUkVQT1JUSU5HX1dSSVRFIiwiVFJBSU5fUkVQT1JUSU5HIiwiTUFSU0hBTExJTkdfV1JJVEUiLCJTVEFUSU9OX1RSQUNLX1dSSVRFIiwiRklFTERfT1BTX1dSSVRFIl0sIndvcmtTdGF0ZSI6IiIsInJhY2YiOiJYN004UCIsIndvcmtDaXR5IjoiIiwibmFtZSI6IlVzZXIgWDdNOFAiLCJwb3NpdGlvbiI6IiIsImRlcGFydG1lbnQiOiIiLCJqb2IiOiIiLCJleHAiOjE3NjE2NDY1ODIsImlhdCI6MTc2MTU5MjU4Mn0.FSiJ6bPwk4EU604wIHf61xX5OwFOe-BfsK4pVRZhZdyPXg_EEW2rGzAuwkqy3Cu7BFYuylpKvnSuE3UYfYtpXNPRQsTtAQBdoZEV43y_xeCO53VGAEi41xeQ19nw7oR0ZG0CSaQPsSXWvwLVX3xTe13quMuMzNSd53qHrrYpRQH8RnyLAjaHh64R8thh8wHCq6vNYkfxJhEPQ0lpjt8S5Z2N76GR8CfeG3WX6iV4wHNEGytfDdfJJfIOiTgNOnyrj0EB9afOa9k6_PlAaQ78eYrcy2PYyQM5B2kLkwKxOS7LjIGkXDEIvPB6cXTjR-TmHiSjqz5lILE6yY4yQ8TM_g; _dd_s=rum=0&amp;expire=1761593495092&amp;logs=0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=0"/>
+    <header name="accept" value="*/*"/>
+    <header name="if-modified-since" value="Tue, 21 Oct 2025 15:36:09 GMT"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="font"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Mon, 27 Oct 2025 19:16:35 GMT&#xd;
+content-type: font/woff&#xd;
+content-length: 309192&#xd;
+last-modified: Thu, 23 Oct 2025 23:41:49 GMT&#xd;
+etag: "68fabd3d-4b7c8"&#xd;
+x-ua-compatible: IE=11&#xd;
+accept-ranges: bytes&#xd;
+x-ua-compatible: IE=11</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/png"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET"
+    name="/precision-train-build/assets/image/log-white.png"
+    path="/precision-train-build/assets/image/log-white.png"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/80439b54-b9cf-4d75-b157-6b4cb7e63b67.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="56474359-77c3-41db-aba0-6590d6194157" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_56474359-77c3-41db-aba0-6590d6194157.png</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_56474359-77c3-41db-aba0-6590d6194157.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/precision-train-build/prebuild"/>
+    <header name="if-none-match" value="&quot;68f7a869-3e41&quot;"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="9796a227f29e4cbd38e610c794426b8b=55b84a249c9c9eda1013d1284408f690; jwt=eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJYN004UCIsInBlcm1pc3Npb25zIjpbIklUUEFETUlOIiwiVFlFU19VU0VSIiwiVFJBSU5fUkVQT1JUSU5HX1dSSVRFIiwiVFJBSU5fUkVQT1JUSU5HIiwiTUFSU0hBTExJTkdfV1JJVEUiLCJTVEFUSU9OX1RSQUNLX1dSSVRFIiwiRklFTERfT1BTX1dSSVRFIl0sIndvcmtTdGF0ZSI6IiIsInJhY2YiOiJYN004UCIsIndvcmtDaXR5IjoiIiwibmFtZSI6IlVzZXIgWDdNOFAiLCJwb3NpdGlvbiI6IiIsImRlcGFydG1lbnQiOiIiLCJqb2IiOiIiLCJleHAiOjE3NjE2NDY1ODIsImlhdCI6MTc2MTU5MjU4Mn0.FSiJ6bPwk4EU604wIHf61xX5OwFOe-BfsK4pVRZhZdyPXg_EEW2rGzAuwkqy3Cu7BFYuylpKvnSuE3UYfYtpXNPRQsTtAQBdoZEV43y_xeCO53VGAEi41xeQ19nw7oR0ZG0CSaQPsSXWvwLVX3xTe13quMuMzNSd53qHrrYpRQH8RnyLAjaHh64R8thh8wHCq6vNYkfxJhEPQ0lpjt8S5Z2N76GR8CfeG3WX6iV4wHNEGytfDdfJJfIOiTgNOnyrj0EB9afOa9k6_PlAaQ78eYrcy2PYyQM5B2kLkwKxOS7LjIGkXDEIvPB6cXTjR-TmHiSjqz5lILE6yY4yQ8TM_g; _dd_s=rum=0&amp;expire=1761593495092&amp;logs=0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="priority" value="i"/>
+    <header name="accept" value="image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8"/>
+    <header name="if-modified-since" value="Tue, 21 Oct 2025 15:36:09 GMT"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Mon, 27 Oct 2025 19:16:35 GMT&#xd;
+content-type: image/png&#xd;
+content-length: 15937&#xd;
+last-modified: Thu, 23 Oct 2025 23:41:49 GMT&#xd;
+etag: "68fabd3d-3e41"&#xd;
+x-ua-compatible: IE=11&#xd;
+accept-ranges: bytes&#xd;
+x-ua-compatible: IE=11</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="application/javascript"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/tyes-app/remoteEntry.js"
+    path="/tyes-app/remoteEntry.js" postType="6"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/80439b54-b9cf-4d75-b157-6b4cb7e63b67.zip"
+    recordedResponseCode="200" responseSize="17074"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="be3c42d4-74f9-4ccd-8fff-6ed47ba3e577" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_be3c42d4-74f9-4ccd-8fff-6ed47ba3e577</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_be3c42d4-74f9-4ccd-8fff-6ed47ba3e577.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="cors"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/precision-train-build/7015.dbfa0bee5850b574.js"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="9796a227f29e4cbd38e610c794426b8b=55b84a249c9c9eda1013d1284408f690; jwt=eyJhbGciOiJSUzI1NiJ9.eyJzdWIiOiJYN004UCIsInBlcm1pc3Npb25zIjpbIklUUEFETUlOIiwiVFlFU19VU0VSIiwiVFJBSU5fUkVQT1JUSU5HX1dSSVRFIiwiVFJBSU5fUkVQT1JUSU5HIiwiTUFSU0hBTExJTkdfV1JJVEUiLCJTVEFUSU9OX1RSQUNLX1dSSVRFIiwiRklFTERfT1BTX1dSSVRFIl0sIndvcmtTdGF0ZSI6IiIsInJhY2YiOiJYN004UCIsIndvcmtDaXR5IjoiIiwibmFtZSI6IlVzZXIgWDdNOFAiLCJwb3NpdGlvbiI6IiIsImRlcGFydG1lbnQiOiIiLCJqb2IiOiIiLCJleHAiOjE3NjE2NDY1ODIsImlhdCI6MTc2MTU5MjU4Mn0.FSiJ6bPwk4EU604wIHf61xX5OwFOe-BfsK4pVRZhZdyPXg_EEW2rGzAuwkqy3Cu7BFYuylpKvnSuE3UYfYtpXNPRQsTtAQBdoZEV43y_xeCO53VGAEi41xeQ19nw7oR0ZG0CSaQPsSXWvwLVX3xTe13quMuMzNSd53qHrrYpRQH8RnyLAjaHh64R8thh8wHCq6vNYkfxJhEPQ0lpjt8S5Z2N76GR8CfeG3WX6iV4wHNEGytfDdfJJfIOiTgNOnyrj0EB9afOa9k6_PlAaQ78eYrcy2PYyQM5B2kLkwKxOS7LjIGkXDEIvPB6cXTjR-TmHiSjqz5lILE6yY4yQ8TM_g; _dd_s=rum=0&amp;expire=1761593495092&amp;logs=0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=1"/>
+    <header name="accept" value="*/*"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="script"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+server: nginx/1.24.0&#xd;
+date: Mon, 27 Oct 2025 19:16:35 GMT&#xd;
+content-type: application/javascript&#xd;
+last-modified: Wed, 15 Oct 2025 13:18:27 GMT&#xd;
+etag: W/"68ef9f23-42b2"&#xd;
+cache-control: no-store, no-cache, must-revalidate, proxy-revalidate&#xd;
+content-encoding: gzip</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>

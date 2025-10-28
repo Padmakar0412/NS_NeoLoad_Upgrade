@@ -1,0 +1,8 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="SearchTerminal" pacingEnd="0" pacingMode="MODE_NO_PACING"
+    pacingStart="0" pacingValue="0" slaProfileEnabled="false"
+    uid="9f8faf5f-419a-4443-9de1-16eb4b1a038c" weightsEnabled="false">
+    <weighted-embedded-action uid="3be35186-d6a9-41fd-bad0-c5f35fab0a0b"/>
+    <weighted-embedded-action uid="3ec00685-a8bc-4724-a9d2-04ef5153d556"/>
+    <weighted-embedded-action uid="fd8fc71a-933b-4315-92c1-7a67b5d78251"/>
+</basic-logical-action-container>

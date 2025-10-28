@@ -1,0 +1,66 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false" name="/security/rba-mock"
+    playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/f39d5237-24db-4de0-9c2f-549dd000d897.zip"
+    slaProfileEnabled="false" thinkTime="16183"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="f39d5237-24db-4de0-9c2f-549dd000d897">
+    <embedded-action>c2ead8a7-02d3-4863-b30b-0c54230a8b63</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_f39d5237-24db-4de0-9c2f-549dd000d897.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" extractorInjectPathPolicy="2"
+    extractorPathPolicy="1" followRedirects="false"
+    generatedByClient="false" linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="POST" name="/security/rba-mock" path="/security/rba-mock"
+    postCharset="iso-8859-1" postType="1"
+    recordedArtifactZipFileName="team/vus/@user@path/%resources%/recorded-artifacts/f39d5237-24db-4de0-9c2f-549dd000d897.zip"
+    recordedResponseCode="307" responseSize="0"
+    serverUid="tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+    slaProfileEnabled="false" uid="c2ead8a7-02d3-4863-b30b-0c54230a8b63" useKeepAlive="false">
+    <binaryPostContentBase64><![CDATA[VEFSR0VUVVJMPWh0dHBzJTNBJTJGJTJGdHllcy11aS10eWVzLXFhLmFwcHMub2NwNG5wLm5zY29ycC5jb20lMkZzZWN1cml0eSUyRnNzbyUzRm9yaWdpbiUzRGh0dHBzJTNBJTJGJTJGdHllcy11aS10eWVzLXFhLmFwcHMub2NwNG5wLm5zY29ycC5jb20mVEFSR0VUVE9LRU5OQU1FPVNBTUwmVEFSR0VUQVBQTElDQVRJT049VFlFUytNb2Rlcm5pemF0aW9uJlNBTUw9SVRQQURNSU4lMkNUWUVTX1VTRVIlMkNUUkFJTl9SRVBPUlRJTkdfV1JJVEUlMkNUUkFJTl9SRVBPUlRJTkclMkNNQVJTSEFMTElOR19XUklURSUyQ1NUQVRJT05fVFJBQ0tfV1JJVEUlMkNGSUVMRF9PUFNfV1JJVEUmUkFDRklEPVg3TThQ]]></binaryPostContentBase64>
+    <responsePageFileDescription>recorded-responses/res_c2ead8a7-02d3-4863-b30b-0c54230a8b63</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_c2ead8a7-02d3-4863-b30b-0c54230a8b63.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="TARGETURL"
+        recordRawValue="https%3A%2F%2Ftyes-ui-tyes-qa.apps.ocp4np.nscorp.com%2Fsecurity%2Fsso%3Forigin%3Dhttps%3A%2F%2Ftyes-ui-tyes-qa.apps.ocp4np.nscorp.com"
+        separator="="
+        value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/security/sso?origin=https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true"
+        name="TARGETTOKENNAME" recordRawValue="SAML" separator="="
+        value="SAML" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true"
+        name="TARGETAPPLICATION" recordRawValue="TYES+Modernization"
+        separator="=" value="TYES Modernization" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="SAML"
+        recordRawValue="ITPADMIN%2CTYES_USER%2CTRAIN_REPORTING_WRITE%2CTRAIN_REPORTING%2CMARSHALLING_WRITE%2CSTATION_TRACK_WRITE%2CFIELD_OPS_WRITE"
+        separator="="
+        value="ITPADMIN,TYES_USER,TRAIN_REPORTING_WRITE,TRAIN_REPORTING,MARSHALLING_WRITE,STATION_TRACK_WRITE,FIELD_OPS_WRITE" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="RACFID"
+        recordRawValue="X7M8P" separator="=" value="X7M8P" valueMode="USE_VALUE"/>
+    <header name="sec-fetch-mode" value="navigate"/>
+    <header name="referer" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/tyes-app/sso"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="9796a227f29e4cbd38e610c794426b8b=55b84a249c9c9eda1013d1284408f690; _dd_s=rum=0&amp;expire=1761593482383&amp;logs=0"/>
+    <header name="accept-language" value="en-US,en;q=0.9"/>
+    <header name="origin" value="https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com"/>
+    <header name="priority" value="u=0, i"/>
+    <header name="sec-fetch-user" value="?1"/>
+    <header name="accept" value="text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"/>
+    <header name="sec-ch-ua" value="&quot;Google Chrome&quot;;v=&quot;141&quot;, &quot;Not?A_Brand&quot;;v=&quot;8&quot;, &quot;Chromium&quot;;v=&quot;141&quot;"/>
+    <header name="sec-ch-ua-mobile" value="?0"/>
+    <header name="sec-ch-ua-platform" value="&quot;Windows&quot;"/>
+    <header name="upgrade-insecure-requests" value="1"/>
+    <header name="content-type" value="application/x-www-form-urlencoded"/>
+    <header name="cache-control" value="max-age=0"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="document"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/2.0 307&#xd;
+server: nginx/1.24.0&#xd;
+date: Mon, 27 Oct 2025 19:16:22 GMT&#xd;
+Content-Length: 0&#xd;
+location: https://tyes-ui-tyes-qa.apps.ocp4np.nscorp.com/security/sso&#xd;
+content-language: en-US&#xd;
+x-ua-compatible: IE=11</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>

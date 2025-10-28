@@ -1,0 +1,42 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="SelectTrain" pacingEnd="0" pacingMode="MODE_NO_PACING"
+    pacingStart="0" pacingValue="0" slaProfileEnabled="false"
+    uid="315553d6-7be1-4ec5-a2ee-106acd65cc6e" weightsEnabled="false">
+    <weighted-embedded-action uid="9114f8e7-1698-442d-a129-73461fc9479e"/>
+    <weighted-embedded-action uid="db0f274b-a0b1-4b81-8230-8a380f89c114"/>
+    <weighted-embedded-action uid="183a2632-9872-4e3f-857f-6d98ef9eb7c6"/>
+    <weighted-embedded-action uid="f6874925-cad5-4586-af12-0ddc1d6423d5"/>
+    <weighted-embedded-action uid="a84f2600-a575-483c-b7f1-a52cf5ddfc57"/>
+    <weighted-embedded-action uid="9baefb30-37a7-4a51-94aa-c18639a2f7d9"/>
+    <weighted-embedded-action uid="7fe20f2c-c150-4b91-8ae1-78d6532488bb"/>
+    <weighted-embedded-action uid="5deec68b-c1df-4310-8887-225a152b83b0"/>
+    <weighted-embedded-action uid="62b13757-35b1-4abb-98a5-76269ef57a45"/>
+    <weighted-embedded-action uid="2f30e69e-a48d-42fa-b606-c868f2056789"/>
+    <weighted-embedded-action uid="705a8e97-f4a5-4477-892e-728d050d3552"/>
+    <weighted-embedded-action uid="a28f84f6-623f-413d-aa82-0a450793eb2f"/>
+    <weighted-embedded-action uid="6f3cee39-3260-4e8b-8612-8d28fb23cec2"/>
+    <weighted-embedded-action uid="5be046ab-485f-4506-808a-ade51fc59644"/>
+    <weighted-embedded-action uid="b207261e-81ca-4b93-8cb2-7dbae0062a9b"/>
+    <weighted-embedded-action uid="7d5516e3-8cbc-43df-9efd-ef361345c01e"/>
+    <weighted-embedded-action uid="2773c3b5-b644-4e99-81e0-8e6d5680ed90"/>
+    <weighted-embedded-action uid="b424ba5e-6e60-4ba4-b5b2-87076573fae2"/>
+    <weighted-embedded-action uid="14423edc-08b7-4cb7-992c-ea52671fda3b"/>
+    <weighted-embedded-action uid="f32fe1b1-905f-4862-b056-ba18a114ab02"/>
+    <weighted-embedded-action uid="a8a3a330-08ef-440c-bf9f-fdeec5d99e22"/>
+    <weighted-embedded-action uid="abf656b3-e8f0-42a1-8f12-14a611028297"/>
+    <weighted-embedded-action uid="dc81c4b5-fb31-469c-aec6-a3ee40b9cd98"/>
+    <weighted-embedded-action uid="053483c7-cdf4-41ee-90ab-11cdf5ebf335"/>
+    <weighted-embedded-action uid="9bcce745-9de4-4ba3-98c3-712183cc433e"/>
+    <weighted-embedded-action uid="2d9de265-3550-4e80-ab04-1a5cec42e5b8"/>
+    <weighted-embedded-action uid="5a3495aa-caee-4d5b-a822-43a6e302a6b4"/>
+    <weighted-embedded-action uid="238f90ea-fc31-4332-b250-393a06f40a1e"/>
+    <weighted-embedded-action uid="910b0460-cdea-4c50-bac3-c8716712b45a"/>
+    <weighted-embedded-action uid="5d3fa56f-0de0-4d83-a249-8409b9f882d2"/>
+    <weighted-embedded-action uid="30b52e32-d009-4c46-8844-36e377fc6624"/>
+    <weighted-embedded-action uid="5ef34520-d39a-42aa-8364-f36cb67dcf46"/>
+    <weighted-embedded-action uid="6a4ca374-46ce-4df1-8677-2613f699bbba"/>
+    <weighted-embedded-action uid="c38633eb-a02e-4b5a-be8d-a7898e4778b6"/>
+    <weighted-embedded-action uid="418e889b-890c-4cba-b38d-a21b0605daae"/>
+    <weighted-embedded-action uid="91878115-33f0-420c-b1ea-d7a9f023866a"/>
+    <weighted-embedded-action uid="fef1ce6a-9385-417a-95c3-02bda129c7eb"/>
+</basic-logical-action-container>
